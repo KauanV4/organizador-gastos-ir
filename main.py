@@ -1,9 +1,13 @@
 from gasto import Gasto
-from registro import RegistroGastos
-
+from repositorio import salvar, carregar
+#Sistema do menu, arquivo responsável pela execução do programa
 def menu():
-    registro = RegistroGastos()
-
+    try:
+        registro = carregar()
+    except ValueError as erro:
+        print(f"Ocorreu um erro: {erro}")
+        return
+    
     while True:
         print("\n=== REGISTRO DE GASTOS ===")
         print("1 - Cadastrar dependente")
@@ -30,11 +34,14 @@ def menu():
             print(f"Erro: {erro}")
 
 
+#METODOS QUE ATRIBUEM FUNCIONALIDADE E RETORNO AO INPUT
+
 
 def opcao_cadastrar_dependente(registro):
-    nome = input("Digite o nome do dependente")
+    nome = input("Digite o nome do dependente: ")
     registro.adicionar_dependente(nome)
     print("Dependente cadastrado")
+    salvar(registro)
 
 def opcao_adicionar_gasto(registro):
     descricao = input("Descrição: ")
@@ -57,6 +64,7 @@ def opcao_adicionar_gasto(registro):
     gasto = Gasto.from_dict(dados)
     registro.adicionar_gasto(gasto)
     print("gasto adicionado")
+    salvar(registro)
 
 def opcao_listar_gastos(registro):
     ano = int(input("digite o ano: "))
