@@ -29,6 +29,19 @@ python main.py      # menu interativo
 python exemplo.py   # demonstração com dados de teste
 
 ```
+-Roadmap do projeto:
+
+- [x] Classe `Gasto` com validações
+- [x] `RegistroGastos`: totais por categoria e cálculo das deduções
+- [x] Menu interativo
+- [x] Salvar e carregar em JSON
+- [ ] Testes automatizados com `pytest`
+- [ ] Melhorias: `pathlib`, type hints, exceções próprias, `date` e `Decimal`
+- [ ] v2: trocar o JSON por SQLite
+- [ ] Consulta de CNPJ do prestador via API
+- [ ] API (FastAPI) e interface web
+
+
 Autor:
 Kauan V. Castro
 
