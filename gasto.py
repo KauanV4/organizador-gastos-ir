@@ -52,11 +52,11 @@ class Gasto:
         ###Normalização do beneficiário###
 
         self.beneficiario = self.beneficiario.strip().lower() or "titular"
-    ###Metodo que defini o ano do gasto###
+    ###Metodo que define o ano do gasto###
     @property
     def ano(self):
         return datetime.strptime(self.data, FORMATO_DATA).year
-    ###Verifição se a categoria pode ser deduzida no imposto de renda###
+    ###Verificação se a categoria pode ser deduzida no imposto de renda###
     @property
     def dedutivel(self):
         if self.categoria in ["saude", "educacao"]:
