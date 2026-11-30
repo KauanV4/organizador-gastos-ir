@@ -5,8 +5,11 @@ from gasto import Gasto
 from registro import RegistroGastos
 
 ARQUIVO = "dados.json"
+###ESTE ARQUIVO É RESPONSÁVEL PARA O SALVAMENTO DOS DADOS FORNECIDOS NO MAIN.PY
 
 
+
+#Grava os dependentes e os gastos do registro num arquivo JSON
 def salvar(registro,caminho=ARQUIVO):
     dados= {"dependentes": registro.dependentes,
             "gastos": [g.to_dict() for g in registro.gastos]}
@@ -15,7 +18,7 @@ def salvar(registro,caminho=ARQUIVO):
         json.dump(dados, arquivo, ensure_ascii=False, indent=2)
 
 
-
+#Lê o arquivo JSON e devolve um RegistroGastos
 def carregar(caminho=ARQUIVO):
     if not os.path.exists(caminho):
         return RegistroGastos()
@@ -37,3 +40,7 @@ def carregar(caminho=ARQUIVO):
 
     except (json.JSONDecodeError, KeyError, TypeError):
         raise ValueError("Arquivo de dados corrompido.")
+
+
+    #OBSERVAÇÃO: Se o arquivo não existe, devolve um registro vazio.
+    #Levanta ValueError se o arquivo estiver corrompido#
