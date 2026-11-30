@@ -1,3 +1,28 @@
 # organizador-gastos-ir
-Programa em Python (POO) para registrar gastos (cartão, boleto, pix) e organizar os que podem ser deduzidos no Imposto de Renda.
+Um projeto de estudo em Python (POO) que registra gastos e organiza os que podem ser deduzidos do Imposto de Renda brasileiro, comparando o modelo completo e o simplificado. As regras são fixas para o ano-calendário 2025 e não são atualizadas.
+
+
+Avisos:
+
+- As regras são do **ano-calendário 2025** (declaração de 2026) e **não são atualizadas**.
+  Para outro ano, é preciso editar os limites no código.
+- O programa **não calcula o imposto devido** (tabela progressiva), só as deduções.
+- Não substitui o programa da Receita Federal nem a orientação de um contador.
+ 
+
+
+ Como rodar
+
+Desenvolvido com Python 3.13. Não precisa instalar nenhuma biblioteca.
+
+```bash
+git clone https://github.com/SEU-USUARIO/organizador-gastos-ir.git
+cd organizador-gastos-ir
+
+python main.py      # menu interativo
+python exemplo.py   # demonstração com dados de teste
+
+```
+Autor
+Kauan V. Castro
 
