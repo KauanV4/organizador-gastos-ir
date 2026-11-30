@@ -9,9 +9,15 @@ Avisos:
 - O programa **não calcula o imposto devido** (tabela progressiva), só as deduções.
 - Não substitui o programa da Receita Federal nem a orientação de um contador.
  
+-O que faz
 
+- Cadastra dependentes
+- Registra gastos com categoria, forma de pagamento, data, beneficiário (titular ou dependente), documento do prestador e comprovante
+- Valida os dados (valor, categoria, forma de pagamento, data e documento obrigatório em saúde e educação)
+- Lista os gastos de um ano
+- Calcula as deduções do ano e indica qual modelo compensa mais
 
- Como rodar
+-Como rodar
 
 Desenvolvido com Python 3.13. Não precisa instalar nenhuma biblioteca.
 
@@ -23,6 +29,6 @@ python main.py      # menu interativo
 python exemplo.py   # demonstração com dados de teste
 
 ```
-Autor
+Autor:
 Kauan V. Castro
 
