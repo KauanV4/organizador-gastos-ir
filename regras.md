@@ -9,4 +9,4 @@ Regras usadas (ano-calendário 2025)
 
 - Gastos de saúde e educação **sem comprovante** não entram no cálculo.
 - O documento do prestador (CPF ou CNPJ) é obrigatório nesses gastos. Por enquanto, o programa só confere se foi preenchido, sem validar os dígitos.
-- Valores conferidos em: **[data]** — fonte: **[Receita Federal]
+- Os valores foram conferidos na fonte oficial da receita federal 
