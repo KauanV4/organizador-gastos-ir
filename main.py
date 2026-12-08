@@ -73,7 +73,8 @@ def opcao_listar_gastos(registro):
         print("Nenhum gasto nesse ano")
     else:
         for gasto in gastos:
-            print(f"{gasto.descricao} - R$ {gasto.valor:.2f}")
+            beneficiario = gasto.beneficiario.title()
+            print(f"{gasto.descricao} - Beneficiário: {beneficiario} - R$ {gasto.valor:.2f}")
 
 
 def resumo_ano(registro):
