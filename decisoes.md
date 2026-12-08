@@ -7,3 +7,4 @@ Decisões de projeto
 - **Escopo**: só as deduções. O imposto devido envolve a tabela progressiva e regras que mudaram em 2026, o que está fora do objetivo do estudo.
 - **Conflito de texto**: métodos da classe com o uso de métodos de strings (.title e .lower em casos diferentes) geravam conflitos entre si na criação de dependentes e gastos, foi usado .lower() em todos os métodos de classe que tem contato com o menu como solução.
 - **Método de criação de testes alterados**: exemplos.py era um placeholder com testes gerados com IA para encontrar problemas durante o desenvolvimento, um documento com pytest foi implementado devido sua eficiência superior e com o intuito adicional para praticar com este framework.
+- **Beneficiario ausente nos dados de resumo json**: problema derivado do metodo de strings em conflito anterior, solução: implementar a variavel e colocar no print.
