@@ -26,7 +26,7 @@ git clone https://github.com/SEU-USUARIO/organizador-gastos-ir.git
 cd organizador-gastos-ir
 
 python main.py      # menu interativo
-python exemplo.py   # demonstração com dados de teste
+python docs/tests   # demonstração com dados de teste
 
 ```
 -Roadmap do projeto:
@@ -36,7 +36,7 @@ python exemplo.py   # demonstração com dados de teste
 - [x] Menu interativo
 - [x] Salvar e carregar em JSON
 - [x] Testes automatizados com `pytest`
-- [ ] v2: trocar o JSON por SQLite  --Em andamento
+- [ ] v2: trocar o JSON por SQLite | -Em andamento-
 - [ ] Melhorias: `pathlib`, type hints, exceções próprias, `date` e `Decimal`
 - [ ] Consulta de CNPJ do prestador via API
 - [ ] API (FastAPI) e interface web
