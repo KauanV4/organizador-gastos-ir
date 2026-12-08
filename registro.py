@@ -14,7 +14,7 @@ class RegistroGastos:
     def adicionar_dependente(self,nome):
         if not isinstance(nome, str):
             raise ValueError("nome invalido")
-        nome = nome.strip().title()
+        nome = nome.strip().lower()
         if not nome.replace(" ", "").isalpha():
          raise ValueError("O nome deve conter apenas letras.")
         if nome == "titular" or nome == "":
