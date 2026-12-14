@@ -22,7 +22,7 @@ Avisos:
 Desenvolvido com Python 3.13. Não precisa instalar nenhuma biblioteca.
 
 ```bash
-git clone https://github.com/SEU-USUARIO/organizador-gastos-ir.git
+git clone https://github.com/KauanV4/organizador-gastos-ir.git
 cd organizador-gastos-ir
 
 python main.py      # menu interativo
