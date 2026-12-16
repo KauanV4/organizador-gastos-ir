@@ -26,7 +26,7 @@ git clone https://github.com/KauanV4/organizador-gastos-ir.git
 cd organizador-gastos-ir
 
 python main.py      # menu interativo
-python docs/tests   # demonstração com dados de teste
+python tests        # demonstração com dados de teste
 
 ```
 -Roadmap do projeto:
